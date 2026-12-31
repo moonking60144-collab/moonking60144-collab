@@ -1,6 +1,4 @@
-# Hello, I'm Wyden
-
-A software engineer who enjoys solving computer science problems.
+![Hello, I'm Wyden | Luo Zhi-Jia. A software engineer who enjoys solving computer science problems.](./wyden.svg)
 
 ## About Me
 
