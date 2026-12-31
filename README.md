@@ -10,10 +10,7 @@ My interests include optimization, resource allocation, production scheduling, a
 
 ## Tech Stack
 
-- **Languages:** TypeScript, JavaScript, Python, Rust, SQL
-- **Frontend:** React, Next.js
-- **Backend:** Node.js, Express, Prisma
-- **Databases:** PostgreSQL, SQLite, Berkeley DB JE
+![TypeScript, JavaScript, Python, Rust, C++, React, Next.js, Node.js, Express, Prisma, PostgreSQL, SQLite, Git, GitHub Actions, Cloudflare](https://skillicons.dev/icons?i=ts,js,py,rust,cpp,react,nextjs,nodejs,express,prisma,postgres,sqlite,git,githubactions,cloudflare&perline=8)
 
 ## Projects
 
