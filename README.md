@@ -1,4 +1,4 @@
-![Hello, I'm Wyden | Luo Zhi-Jia. A software engineer who enjoys solving computer science problems. Simplicity takes effort.](./wyden.svg)
+![Hello, I'm Wyden | Luo Zhi-Jia. A software engineer who enjoys solving computer science problems. Simplicity takes effort.](./Wyden-Infinity.gif)
 
 ## About Me
 
