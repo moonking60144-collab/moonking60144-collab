@@ -6,6 +6,8 @@ I work on digital transformation as an in-house software engineer at a manufactu
 
 My interests include optimization, resource allocation, production scheduling, and decision support systems.
 
+[Resume 履歷] << Click me (https://moonking60144-collab.github.io/resume/) · 
+
 ## Tech Stack
 
 ![TypeScript, JavaScript, Python, Rust, C++, React, Next.js, Node.js, Express, Prisma, PostgreSQL, SQLite, Git, GitHub Actions, Cloudflare](https://skillicons.dev/icons?i=ts,js,py,rust,cpp,react,nextjs,nodejs,express,prisma,postgres,sqlite,git,githubactions,cloudflare&perline=8)
@@ -18,4 +20,4 @@ My interests include optimization, resource allocation, production scheduling, a
 - [Agent-Config](https://github.com/moonking60144-collab/Agent-Config) · Manage and evaluate coding workflows across Codex, Claude Code, and Antigravity.
 - [Command Atlas](https://moonking60144-collab.github.io/command-cheatsheet/) · Find developer commands by task. [Source](https://github.com/moonking60144-collab/command-cheatsheet)
 
-[Portfolio](https://moonking60144-collab.github.io/resume/) · [LeetCode](https://leetcode.com/u/lqnIBxO4ep/)
+[LeetCode](https://leetcode.com/u/lqnIBxO4ep/)
