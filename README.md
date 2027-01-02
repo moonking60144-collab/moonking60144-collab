@@ -6,7 +6,7 @@ I work on digital transformation as an in-house software engineer at a manufactu
 
 My interests include optimization, resource allocation, production scheduling, and decision support systems.
 
-[Resume 履歷] << Click me (https://moonking60144-collab.github.io/resume/) · 
+**[Resume 履歷 ↗](https://moonking60144-collab.github.io/resume/)**
 
 ## Tech Stack
 
