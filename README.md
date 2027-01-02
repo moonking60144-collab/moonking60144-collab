@@ -6,7 +6,7 @@ I work on digital transformation as an in-house software engineer at a manufactu
 
 My interests include optimization, resource allocation, production scheduling, and decision support systems.
 
-**[Resume 履歷 ↗](https://moonking60144-collab.github.io/resume/)**
+[<img src="./icons/resume.svg" alt="" width="21" height="21" align="middle"> **Resume 履歷 ↗**](https://moonking60144-collab.github.io/resume/) &nbsp;&nbsp; [<img src="./icons/leetcode.svg" alt="" width="17" height="17" align="middle"> **LeetCode ↗**](https://leetcode.com/u/lqnIBxO4ep/)
 
 ## Tech Stack
 
@@ -19,5 +19,3 @@ My interests include optimization, resource allocation, production scheduling, a
 - [Rust JE Reader](https://moonking60144-collab.github.io/resume/#je) · Reconstruct consistent snapshots from Berkeley DB Java Edition logs.
 - [Agent-Config](https://github.com/moonking60144-collab/Agent-Config) · Manage and evaluate coding workflows across Codex, Claude Code, and Antigravity.
 - [Command Atlas](https://moonking60144-collab.github.io/command-cheatsheet/) · Find developer commands by task. [Source](https://github.com/moonking60144-collab/command-cheatsheet)
-
-[LeetCode](https://leetcode.com/u/lqnIBxO4ep/)
