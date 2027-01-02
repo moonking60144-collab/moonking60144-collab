@@ -6,7 +6,7 @@ I work on digital transformation as an in-house software engineer at a manufactu
 
 My interests include optimization, resource allocation, production scheduling, and decision support systems.
 
-[<img src="./icons/resume.svg" alt="" width="23" height="21" align="top">**Resume&nbsp;履歷&nbsp;↗**](https://moonking60144-collab.github.io/resume/) &nbsp; [<img src="./icons/leetcode.svg" alt="" width="22" height="21" align="top">**LeetCode&nbsp;↗**](https://leetcode.com/u/lqnIBxO4ep/) &nbsp; [<img src="./icons/gmail.svg" alt="moonking60144@gmail.com" width="223" height="21" align="top">](mailto:moonking60144@gmail.com)
+[<img src="./icons/resume.svg" alt="" width="23" height="21" align="top">**Resume&nbsp;履歷**](https://moonking60144-collab.github.io/resume/) &nbsp; [<img src="./icons/leetcode.svg" alt="" width="22" height="21" align="top">**LeetCode**](https://leetcode.com/u/lqnIBxO4ep/) &nbsp; [<img src="./icons/gmail.svg" alt="moonking60144@gmail.com" width="223" height="21" align="top">](mailto:moonking60144@gmail.com)
 
 ## Tech Stack
 
